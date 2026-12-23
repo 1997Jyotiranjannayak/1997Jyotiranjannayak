@@ -1,75 +1,217 @@
-<!-- Animated Header -->
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=40&pause=1000&color=6842FF&center=true&vCenter=true&random=false&width=500&height=70&lines=Hi+there!+%F0%9F%91%8B;I'm+Jyotiranjan+Nayak;" alt="Typing SVG"/>
-</h1>
 
-<!-- Social Links with Hover Effect and Rounded Corners -->
-<div align="center">
-  <a href="https://www.driemspolytechnic.org/jyotiranjan-nayak-2/" title="Portfolio"><img src="https://img.shields.io/badge/Website-4A154B?style=for-the-badge&logo=web&logoColor=white&border_radius=10"/></a>
-  <a href="https://www.linkedin.com/in/jyotiranjan-nayak-ab53a9185/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&border_radius=10"/></a>
-  <a href="https://x.com/jyotira98591879?t=fI8bA7qUlRF0eWPlNXPW1Q&s=09" title="X (Twitter)"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white&border_radius=10"/></a>
-  <!--<a href="#" title="Instagram"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&border_radius=10"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white&border_radius=10"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white&border_radius=10"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white&border_radius=10"/></a>-->
-</div>
+<!-- ===================================================== -->
+<!-- JYOTI RANJAN NAYAK | ACADEMIC RESEARCHER PROFILE       -->
+<!-- ===================================================== -->
 
-<!-- Animated Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header"/>
+<h1 align="center">Jyoti Ranjan Nayak</h1>
 
-## 👨🏻‍💻 About Me
-<img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/main/Assets/illustration.png" width="350px" align="right" alt="Coding illustration">
+<h3 align="center">
+Assistant Professor | Research Scholar | Computer Science & Engineering
+</h3>
 
-```javascript
-const Jyotiranjan = {
-    Education: "Computer Science & Engineering",
-    Passion: ["Web Development", "Robotics", "IoT", "AI"],
-    Website: "jrn.vercel.app",
-    Focused: "True"
-};
-```
-<p align="left">
-  A passionate Computer & Science Engineering student, I strive to bridge the gap between innovative ideas and transformative technologies. My expertise includes <b>web development</b>, <b>robotics</b>, <b>IoT systems</b>, and <b>collaborative GitHub projects</b>.
+<p align="center">
+  <a href="https://www.driemspolytechnic.org/jyotiranjan-nayak-2/">
+    Institutional Profile
+  </a> •
+  <a href="https://scholar.google.com/citations?user=GkhF9dgAAAAJ">
+    Google Scholar
+  </a> •
+  <a href="https://www.researchgate.net/profile/Jyoti-Nayak-11">
+    ResearchGate
+  </a> •
+  <a href="https://www.linkedin.com/in/jyotiranjan-nayak-ab53a9185">
+    LinkedIn
+  </a>
 </p>
 
-## 🛠️ Technologies & Tools
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,cpp,arduino,html,css,react,nodejs,git,vscode&theme=dark" alt="Skills">
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Research-Artificial%20Intelligence-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Research-Machine%20Learning-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Research-Cloud%20Computing-orange?style=for-the-badge"/>
+</p>
+
+---
+
+## 👨‍🔬 About Me
+
+I am **Jyoti Ranjan Nayak**, an Assistant Professor in the Department of Computer Science and Engineering at **DRIEMS Polytechnic (Autonomous), Cuttack, Odisha, India**, and a part-time Ph.D. Research Scholar at Odisha University of Technology and Research (OUTR), Bhubaneswar.
+
+My academic and research interests focus on developing intelligent, adaptive, and sustainable computational solutions using Artificial Intelligence, Machine Learning, Deep Learning, Reinforcement Learning, and Metaheuristic Optimization.
+
+I am particularly interested in bridging theoretical research with practical applications in healthcare intelligence, cloud resource management, smart systems, and intelligent computing.
+
+My research involves interdisciplinary approaches integrating AI-driven optimization, predictive analytics, intelligent automation, and sustainable computing technologies.
+
+---
+
+## 🎓 Academic & Professional Profile
+
+- **Current Position:** Assistant Professor, Department of CSE
+- **Institution:** DRIEMS Polytechnic (Autonomous), Cuttack
+- **Research Status:** Part-time Ph.D. Research Scholar
+- **Research Institution:** Odisha University of Technology and Research (OUTR), Bhubaneswar
+- **Ph.D. Specialization:** Cloud Computing
+- **Professional Interests:** Teaching, Research, Innovation and Technology Development
+
+---
+
+## 🔬 Research Interests
+
+| Research Domain | Research Focus |
+|---|---|
+| Artificial Intelligence | Intelligent decision-making and predictive systems |
+| Machine Learning | Classification, prediction and optimization |
+| Deep Learning | CNN, Transfer Learning and Neural Networks |
+| Reinforcement Learning | Adaptive learning and intelligent optimization |
+| Cloud Computing | Sustainable resource management and load balancing |
+| Metaheuristic Optimization | WOA, PSO, GA, GWO and hybrid optimization |
+| Healthcare AI | Medical image analysis and disease prediction |
+| Natural Language Processing | Sentence-BERT and semantic understanding |
+| Internet of Things | Smart monitoring and intelligent embedded systems |
+| Green Computing | Energy-efficient and sustainable computing |
+
+---
+
+## 🎯 Current Ph.D. Research
+
+### Hybrid Learning and Meta Heuristic Integration for Sustainable Energy Efficient Load Balancing in Cloud Data Centers
+
+**Research Institution:** Odisha University of Technology and Research (OUTR), Bhubaneswar.
+
+My doctoral research focuses on integrating Reinforcement Learning and Metaheuristic Optimization techniques to develop adaptive and energy-efficient resource management strategies for cloud data centers.
+
+**Major Research Objectives:**
+
+- Develop intelligent load-balancing mechanisms using Reinforcement Learning.
+- Integrate Metaheuristic Optimization for efficient VM allocation and consolidation.
+- Develop adaptive optimization strategies for dynamic cloud workloads.
+- Minimize energy consumption and SLA violations.
+- Reduce unnecessary Virtual Machine migration overhead.
+- Investigate sustainable and scalable cloud resource management.
+
+**Key Technologies:** Python, Reinforcement Learning, PPO, Q-Learning, Whale Optimization Algorithm, PSO, GWO and CloudSim.
+
+---
+
+## 📚 Selected Research Publications
+
+My research contributions cover Artificial Intelligence, Machine Learning, Deep Learning, Healthcare Analytics, IoT and Intelligent Computing.
+
+### Artificial Intelligence & Deep Learning
+
+1. Knowledge Graph-Augmented Image Captioning: Improving Contextual Understanding with Hybrid ViT-GAT Architecture.
+2. Machine Learning Approach for Image Caption Generation.
+3. Deep Learning for Cervical Cancer Detection: Enhancing Accuracy with Adaptive Test-Time Augmentation (ATTA).
+4. An Approach for Environmental Sound Analysis and Classification Using Deep Learning Approaches.
+
+### Healthcare & Medical AI
+
+5. Federated Learning for Breast Cancer Prediction: Comparative Analysis of Traditional and Ensemble Models.
+6. Hybrid Hyperparameter Optimization Using Bayes CV and TPE for Early Breast Cancer Detection with EfficientNetB4 on Medical Ultrasound Imaging.
+7. Predictive Analytics in Healthcare Systems.
+
+### IoT & Intelligent Systems
+
+8. Real-Time Servo Motor Control over Wi-Fi using ESP32 and WebSocket.
+9. IoT-Based Solar Light.
+10. AI-Based Device for Weather Forecasting.
+11. AI-Based Device for Soil Sample Testing.
+
+### Natural Language Processing
+
+12. Duplicate Question Pair Detection Using Sentence BERT and Machine Learning.
+
+### Cloud Computing
+
+13. A Novel Metaheuristic Approach to VM Consolidation: Hedgehog Hibernation Optimization for Cloud Computing.
+
+*For the complete and updated publication list, visit my Google Scholar and ResearchGate profiles.*
+
+---
+
+## 🏆 Patents & Intellectual Contributions
+
+- AI-Based Device for Soil Sample Testing.
+- AI-Based Device for Weather Forecasting.
+- IoT-Based Solar Light.
+- Air Quality Monitoring System.
+- UK Registered Design: Heart Monitor with Heart Attack Detection.
+
+---
+
+## 💻 Technical Skills & Research Tools
+
+### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+### AI & Machine Learning
+<p>
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+</p>
+
+### Development & Research Tools
+<p>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+</p>
+
+---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=1997Jyotiranjannayak&theme=dark&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub Stats" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1997Jyotiranjannayak&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" width="49%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=1997Jyotiranjannayak&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=1997Jyotiranjannayak&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=1997Jyotiranjannayak&theme=dark&hide_border=false" width="60%"/>
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=1997Jyotiranjannayak&theme=tokyonight&hide_border=true"/>
+</p>
 
-<div align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=1997Jyotiranjannayak&bg_color=000000&color=ffffff&line=00ff04&point=ff0000&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+---
+
+## 🌐 Academic & Research Profiles
+
+<p align="center">
+  <a href="https://scholar.google.com/citations?user=GkhF9dgAAAAJ">
+    <img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white"/>
   </a>
-</div>
+  <a href="https://www.researchgate.net/profile/Jyoti-Nayak-11">
+    <img src="https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/jyotiranjan-nayak-ab53a9185">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
+---
 
+## 🤝 Collaboration & Research Opportunities
 
-## 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=1997Jyotiranjannayak&theme=darkhub&no-frame=true&no-bg=true&column=9" width="100%" alt="Trophies">
-</div>
+I am interested in academic collaborations, interdisciplinary research, research publications, innovative projects, and open-source development in the areas of:
 
-## ✍️ Random Dev Quote
-<div align="left">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote">
-</div>
+- Artificial Intelligence and Machine Learning
+- Reinforcement Learning and Metaheuristic Optimization
+- Sustainable Cloud Computing
+- Healthcare Intelligence and Medical AI
+- IoT and Smart Computing Systems
 
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"/>
+**Let's collaborate to develop intelligent and sustainable technological solutions.**
 
-<!-- Profile Views Counter -->
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=1997Jyotiranjannayak&style=for-the-badge&color=blueviolet&border_radius=10" alt="Profile Views">
+<p align="center">
+  <b>Research • Innovation • Collaboration • Sustainable Computing</b>
+</p>
+
+<p align="center">
+  <i>Advancing Intelligent Computing Through Research and Innovation.</i>
 </p>
