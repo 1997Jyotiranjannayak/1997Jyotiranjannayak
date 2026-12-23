@@ -34,7 +34,7 @@ Assistant Professor | Research Scholar | Computer Science & Engineering
 
 ## 👨‍🔬 About Me
 
-I am **Jyoti Ranjan Nayak**, an Assistant Professor in the Department of Computer Science and Engineering at **DRIEMS Polytechnic (Autonomous), Cuttack, Odisha, India**, and a part-time Ph.D. Research Scholar at Odisha University of Technology and Research (OUTR), Bhubaneswar.
+I am **Jyoti Ranjan Nayak**, an Assistant Professor in the Department of Computer Science and Engineering at **DRIEMS Polytechnic (Autonomous), Cuttack, Odisha, India**, and Ph.D. (Research Scholar) at Odisha University of Technology and Research (OUTR), Bhubaneswar.
 
 My academic and research interests focus on developing intelligent, adaptive, and sustainable computational solutions using Artificial Intelligence, Machine Learning, Deep Learning, Reinforcement Learning, and Metaheuristic Optimization.
 
